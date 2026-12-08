@@ -25,7 +25,7 @@ One person doing product, code, QA and release. I believe *one less abstraction 
 | --- | --- |
 | **Who I am** | Vocational student and a one-person dev team: product, coding, testing and release all run by me |
 | **Approach** | Native first. If the platform API can do it, no framework; if the system toolchain can do it, no build system |
-| **Currently building** | A Gradle-free Android build chain, a guardrail SDK for AI agent function calls, an audit-only disk CLI that never deletes, and a dependency-free personal site |
+| **Currently building** | A Gradle-free Android build chain, a guardrail SDK for AI agent function calls, an audit-only disk CLI that never deletes, a dependency-free personal site, and a GPT written from scratch in pure NumPy |
 | **What I believe** | Fewer dependencies, fewer failure surfaces. A reproducible build beats a clever one |
 
 ## What I'm building
@@ -91,6 +91,17 @@ One person doing product, code, QA and release. I believe *one less abstraction 
 - 30 line slots, 20 banned phrases, a working lint script and 10 baseline tests, plus the Fault Bloom visual system
 - Two-stage CI: greyscale reporting first, blocking gate once the backlog reaches zero
 
+### Gibbous · 几望
+
+> A minimal GPT written from scratch in pure NumPy — no PyTorch, no autograd, no `transformers`. Forward and backward passes are hand-derived, then verified against central-difference numerical gradients. Almost full, never full.
+
+[![Repo](https://img.shields.io/badge/repo-gibbous-1f6feb?logo=github&logoColor=white)](https://github.com/wang-sunyang/gibbous)
+[![License](https://img.shields.io/github/license/wang-sunyang/gibbous?label=license&color=2ea44f)](https://github.com/wang-sunyang/gibbous/blob/master/LICENSE)
+[![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)](https://github.com/wang-sunyang/gibbous)
+
+- 0.47M-parameter character-level transformer: RMSNorm + RoPE + SwiGLU, all backpropagated by hand
+- Gradient check at 1.33e-4 (gate < 1e-3); a reproducible "proof I actually wrote one" rather than a usable model
+
 ## Toolbox
 
 <div align="center">
@@ -134,6 +145,7 @@ One person doing product, code, QA and release. I believe *one less abstraction 
 | [wang-sunyang.github.io](https://github.com/wang-sunyang/wang-sunyang.github.io) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/wang-sunyang.github.io) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/wang-sunyang.github.io) |
 | [moltdisk](https://github.com/wang-sunyang/moltdisk) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/moltdisk) | ![release](https://img.shields.io/github/v/release/wang-sunyang/moltdisk) | ![last](https://img.shields.io/github/last-commit/wang-sunyang/moltdisk) |
 | [marvis-persona-spec](https://github.com/wang-sunyang/marvis-persona-spec) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/marvis-persona-spec) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/marvis-persona-spec) |
+| [gibbous](https://github.com/wang-sunyang/gibbous) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/gibbous) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/gibbous) |
 
 ### CI status
 

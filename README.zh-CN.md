@@ -25,7 +25,7 @@
 | --- | --- |
 | **身份** | 中职在读，同时是一人成军的独立开发者：产品、编码、测试、发版全流程自己跑 |
 | **技术取向** | 原生实现优先。能用平台 API 就不引框架，能用系统工具链就不上构建系统 |
-| **在做的事** | 一个绕开 Gradle/AGP 的 Android 构建链、一套给 AI Agent 调用加闸门的 SDK、一个只审计不删除的磁盘体检 CLI、一个零依赖的个人站点 |
+| **在做的事** | 一个绕开 Gradle/AGP 的 Android 构建链、一套给 AI Agent 调用加闸门的 SDK、一个只审计不删除的磁盘体检 CLI、一个零依赖的个人站点，以及一个纯 NumPy 从零手写的 GPT |
 | **相信的事** | 依赖越少，出问题的面越小；可复现的构建比聪明的构建更值钱 |
 
 ## 在做的项目
@@ -91,6 +91,17 @@
 - 30 格台词位、20 条禁句、可运行的 lint 脚本与 10 条基准测试，附 Fault Bloom 视觉系统
 - CI 两段式接入：先出灰阶报告不阻塞，存量清零后再开门禁
 
+### 几望 Gibbous
+
+> 一个纯 NumPy 从零手写的最小 GPT——不用 PyTorch、不用 autograd、不用 `transformers`。前向与反向全部手推，再用中心差分数值梯度逐个核对。将满未满，所以叫几望。
+
+[![Repo](https://img.shields.io/badge/repo-gibbous-1f6feb?logo=github&logoColor=white)](https://github.com/wang-sunyang/gibbous)
+[![License](https://img.shields.io/github/license/wang-sunyang/gibbous?label=license&color=2ea44f)](https://github.com/wang-sunyang/gibbous/blob/master/LICENSE)
+[![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)](https://github.com/wang-sunyang/gibbous)
+
+- 0.47M 参数字符级 Transformer：RMSNorm + RoPE + SwiGLU，梯度全部手推
+- 梯度检查误差 1.33e-4（门槛 < 1e-3）；是一份「我确实从零写通一次」的证据，不是一个能用的模型
+
 ## 技术栈
 
 <div align="center">
@@ -134,6 +145,7 @@
 | [wang-sunyang.github.io](https://github.com/wang-sunyang/wang-sunyang.github.io) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/wang-sunyang.github.io) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/wang-sunyang.github.io) |
 | [moltdisk](https://github.com/wang-sunyang/moltdisk) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/moltdisk) | ![release](https://img.shields.io/github/v/release/wang-sunyang/moltdisk) | ![last](https://img.shields.io/github/last-commit/wang-sunyang/moltdisk) |
 | [marvis-persona-spec](https://github.com/wang-sunyang/marvis-persona-spec) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/marvis-persona-spec) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/marvis-persona-spec) |
+| [gibbous](https://github.com/wang-sunyang/gibbous) | ![lang](https://img.shields.io/github/languages/top/wang-sunyang/gibbous) | — | ![last](https://img.shields.io/github/last-commit/wang-sunyang/gibbous) |
 
 ### 工作流状态
 
